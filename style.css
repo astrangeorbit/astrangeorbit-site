@@ -1,4 +1,12 @@
+@font-face {
+  font-family: "Grand Exposition Sign";
+  src: url("/fonts/grand_exposition_sign.otf") format("opentype");
+  font-display: swap;
+}
+
 :root {
+  --sign: "Grand Exposition Sign", Georgia, serif;
+  --body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
   --ivory: #F4EFE2;
   --teal-deep: #133840;
   --teal: #1F6E7A;
@@ -13,7 +21,7 @@
 html { background: var(--teal-deep); }
 
 body {
-  font-family: "Trebuchet MS", "Gill Sans", Verdana, sans-serif;
+  font-family: var(--body);
   background: var(--teal-deep);
   color: var(--ivory);
   line-height: 1.6;
@@ -41,7 +49,7 @@ main {
 .studio-logo.small { width: min(300px, 70%); }
 
 .coming-soon {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--sign);
   font-size: clamp(2.2rem, 9vw, 5rem);
   line-height: 1;
   letter-spacing: 0.06em;
@@ -76,8 +84,9 @@ p { max-width: 56ch; margin: 0 auto 16px; font-size: 1.1rem; }
   background: var(--copper);
   color: var(--ivory);
   text-decoration: none;
-  font-size: 1rem;
-  letter-spacing: 0.12em;
+  font-family: var(--sign);
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   border-radius: 999px;
   border: 2px solid var(--brass);
@@ -86,6 +95,15 @@ p { max-width: 56ch; margin: 0 auto 16px; font-size: 1.1rem; }
 .button:hover { background: var(--coral); }
 
 /* Planet Tomorrow page */
+.tagline {
+  font-family: var(--sign);
+  font-size: 1.6rem;
+  color: var(--brass);
+  margin: 8px auto 20px;
+}
+
+ul.facts strong { color: var(--brass); }
+
 .story { text-align: left; max-width: 62ch; margin: 0 auto; }
 
 h1.sr-only {
@@ -97,7 +115,7 @@ h1.sr-only {
 }
 
 h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--sign);
   font-size: 1.6rem;
   color: var(--brass);
   margin: 44px auto 12px;
