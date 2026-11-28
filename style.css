@@ -1,0 +1,142 @@
+:root {
+  --ivory: #F4EFE2;
+  --teal-deep: #133840;
+  --teal: #1F6E7A;
+  --copper: #C87544;
+  --brass: #C79A4B;
+  --coral: #E86F58;
+  --limestone: #D8CCB8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--teal-deep); }
+
+body {
+  font-family: "Trebuchet MS", "Gill Sans", Verdana, sans-serif;
+  background: var(--teal-deep);
+  color: var(--ivory);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  text-align: center;
+}
+
+.studio-logo {
+  display: block;
+  width: min(720px, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+
+.studio-logo.small { width: min(300px, 70%); }
+
+.coming-soon {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 9vw, 5rem);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  margin: 40px 0 8px;
+}
+
+.rule {
+  height: 4px;
+  width: 120px;
+  background: var(--coral);
+  margin: 32px auto;
+  border-radius: 2px;
+}
+
+.game-logo {
+  display: block;
+  width: min(520px, 90%);
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.game-logo.hero { width: min(620px, 92%); margin-bottom: 8px; }
+
+p { max-width: 56ch; margin: 0 auto 16px; font-size: 1.1rem; }
+
+.button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 14px 34px;
+  background: var(--copper);
+  color: var(--ivory);
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  border: 2px solid var(--brass);
+}
+
+.button:hover { background: var(--coral); }
+
+/* Planet Tomorrow page */
+.story { text-align: left; max-width: 62ch; margin: 0 auto; }
+
+h1.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  color: var(--brass);
+  margin: 44px auto 12px;
+  max-width: 62ch;
+  text-align: left;
+}
+
+.story p { margin-left: 0; margin-right: 0; max-width: none; }
+
+ul.facts { list-style: none; max-width: 62ch; margin: 0 auto; text-align: left; }
+
+ul.facts li {
+  padding: 10px 0 10px 22px;
+  border-bottom: 1px solid rgba(244, 239, 226, 0.2);
+  position: relative;
+}
+
+ul.facts li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.2em;
+  width: 8px;
+  height: 8px;
+  background: var(--copper);
+  border-radius: 50%;
+}
+
+.back { margin-top: 48px; }
+
+.back a { color: var(--brass); text-decoration: none; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.9rem; }
+
+.back a:hover { color: var(--coral); }
+
+footer {
+  border-top: 6px solid var(--copper);
+  text-align: center;
+  padding: 22px 24px;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--limestone);
+}
