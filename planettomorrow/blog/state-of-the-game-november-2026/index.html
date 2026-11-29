@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State of the Game: November 2026 | Planet Tomorrow Developer Blog</title>
+<meta name="description" content="The first pavilion is finished, three rigs are playable, and playtesters found the holes in our economy. Where Planet Tomorrow stands at build 0.3.2, and what comes next.">
+<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
+<script src="/planettomorrow/nav.js" defer></script>
+</head>
+<body>
+<div class="pt-shell">
+<nav class="pt-nav" aria-label="Planet Tomorrow" data-current="blog">
+  <a class="pt-nav-head" href="/planettomorrow/">Home</a>
+  <details class="pt-nav-group" data-group="patchnotes">
+    <summary>Patch Notes</summary>
+    <ul><li><a href="/planettomorrow/patchnotes/">All patch notes</a></li></ul>
+  </details>
+  <details class="pt-nav-group" data-group="blog">
+    <summary>Developer Blog</summary>
+    <ul><li><a href="/planettomorrow/blog/">All posts</a></li></ul>
+  </details>
+</nav>
+<main>
+  <a href="/planettomorrow/"><img class="game-logo" src="/img/planet-tomorrow.webp" alt="Planet Tomorrow: The Grand Exposition" width="1100" height="532"></a>
+  <article class="post">
+    <p class="post-meta">Developer Blog &middot; November 29, 2026</p>
+    <h1 class="post-title">State of the Game: November 2026</h1>
+    <p class="lead">The first pavilion is done, three rigs are playable, and the people playing our builds found every hole in the economy. Here's where Planet Tomorrow stands at build 0.3.2, what's still rough, and what we're building next.</p>
+
+    <h2>Where we are</h2>
+    <p>The version number tells you most of it. The 3 in 0.3.2 means the first pavilion, Sunward Lagoon, works from start to finish. You crash-land, fight across all three of its zones, beat the boss, and walk away with the first stamp on your Travel Ticket.</p>
+    <p>That's one stamp out of ten. It's a small slice of the fair. It's also the first time the game has been one complete thing you can play through, rather than a set of systems waiting for a place to live. That felt like the right moment to stop and write down where we've got to.</p>
+
+    <h2>What a run looks like</h2>
+    <p>Each zone opens somewhere quiet, with no robots, so you get a breath before things start. Then you drive out and the fair notices you.</p>
+    <p><strong>Sunward Lagoon Arrivals</strong> is where your crew's ship came down. You're salvaging your own wreck in the afternoon sun while the robots arrive. <strong>Fountain Plaza</strong> is set at golden hour: a gate slams shut behind you, kills fill a gauge, and every so often a miniboss shows up to interrupt. The Tour Guide, the Showman and the Security Marshal all have opinions about visitors. <strong>Boardwalk and Pavilion</strong> happens at dusk, on a pier that builds itself out ahead of you over the water until you've done enough damage to earn the dock. At the far end, the Pavilion Director is waiting.</p>
+    <p>The light changes as you go: afternoon, then golden hour, then dusk. We wanted a pavilion to feel like a long day, and the robots' lamps and the rig's headlights do more of the work as the sun goes down.</p>
+    <p>Nothing runs on a timer. Each zone ends its own way. That rule has cost us the most design time, and we think it's the reason the three zones don't feel like the same arena with a new coat of paint.</p>
+    <p>The minibosses on the pier are a good example of how we want enemies to feel. They aren't robots in costumes. They're the fair itself, gone wrong: a jukebox, a claw machine, a high striker, a fortune-telling automaton, a shooting gallery. If something stood at a World's Fair, we want it trying to kill you.</p>
+
+    <h2>Three rigs</h2>
+    <p>You play as one of a crew of salvagers, each in their own machine, and three of those machines are in the game now.</p>
+    <p><strong>The Breacher</strong> is the one we started with: a squat burnt-orange crawler on treads that carries a Pulse Hammer, a Scrap Mortar or a Drone Bay on its collar. It's steady, it hits hard, and it forgives mistakes.</p>
+    <p><strong>The Deadeye</strong> floats. It runs on drift pads or gyro fans, so it slides through corners rather than gripping them, and its shots ricochet from robot to robot. Learning to line up the bounces is the whole class.</p>
+    <p><strong>The Cutter</strong> is the newest and the strangest. It's a wedge-shaped cab on two big wheels, and everything it throws (saw discs, a ring of shards, a halo of shredded scrap) stays on a magnetic leash around the rig. Its dodge flicks blades out of its sides, so the right way to play it is to dive into a pack and back out again, cutting both ways.</p>
+    <p>Each rig has its own parts, skills, modifiers and mastery tree. The Workshop, where you spend scrap between runs, is shared, so time on one rig is never wasted on another. Three more classes exist on paper and come later.</p>
+    <p>The crew also talks now. As of this week every driver has a voice over a crackly radio, and the fair's old PA announcer still welcomes you to each zone and introduces each miniboss by name. It's the first batch of lines, so tell us which ones get old.</p>
+
+    <h2>What playtesters broke</h2>
+    <p>The builds go out to a small group of friends, and they've been very good at finding the places where the game pays you for the wrong thing.</p>
+    <p>The best one: robots can't follow you into a zone's safe area. One player worked out that the Scrap Mortar could reach them anyway. He parked inside, shelled the swarm from complete safety, popped out to pick up what dropped, and went back in. He got to level 30 on the first zone that way. Someone else collected more than 1,500 scrap in one run simply by never finishing the objective. And dying cost nothing: a lost run paid out exactly like a win.</p>
+    <p>Those looked like three bugs, but they had one cause. The game paid you for staying, and never for finishing. So we changed what pays. Weapons now hold fire while you're in the safe area. Robots don't drop scrap at all anymore. Scrap comes from objectives, from a run counter that fills over ten minutes, and from a bonus you only get on a clear. Lose the run and you keep what you earned, but the bonus is gone.</p>
+    <p>A normal clear of Sunward Lagoon pays about what it did before. Farming it just doesn't pay any better than playing it.</p>
+
+    <h2>What isn't good enough yet</h2>
+    <p>Plenty. These are the ones at the top of the list:</p>
+    <ul class="facts">
+      <li><strong>Long runs get brutal.</strong> Stretch a zone out to around level 30 and the robots kill you in one hit. We toned down how fast their damage climbs, but not enough. Fixing the farming should make long runs rarer, but the curve still needs work.</li>
+      <li><strong>A sound problem at the end of the first zone.</strong> Players have had the sound crash when they clear it, and we haven't been able to make it happen ourselves. If it happens to you, tell us exactly what you heard and what was on screen.</li>
+      <li><strong>Skill effects look plainer than everything around them.</strong> The world and the rigs have had a lot of care. The skills haven't had the same attention yet, and you can see it.</li>
+      <li><strong>Your rig doesn't show damage.</strong> It smokes when it's low, and that's it. We want plates hanging off and parts falling away as the hull drops.</li>
+      <li><strong>The story pages need another pass.</strong> The dialogue is stiff, and the crew don't sound like the hard-bitten salvagers they're meant to be. We're rewriting them.</li>
+      <li><strong>Some big minibosses move too softly.</strong> Large metal bodies should move like large metal bodies.</li>
+    </ul>
+
+    <h2>What's next</h2>
+    <p>Next up is the Transit Concourse, the stretch you have to fight through to get from one pavilion to the next. It's the 0.4 milestone. It reuses the system that builds the pier ahead of you, with its own look and its own trouble. We're also chewing on an idea for it that would change how it plays quite a lot. More on that once it's decided.</p>
+    <p>After that it's the Hall of Automation and stamp number two. Further out, we want every zone to have an optional objective that only one class can do, so going back with a different rig gets you something new.</p>
+    <p>The patch notes have the details of every build. This blog is for the bigger picture. If you're playing the friends builds, keep the notes coming. They've shaped this game more than anything we've planned.</p>
+  </article>
+  <p class="back"><a href="/planettomorrow/blog/">&larr; Developer Blog</a></p>
+</main>
+</div>
+<footer>&copy; Strange Orbit Entertainment</footer>
+</body>
+</html>

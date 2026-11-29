@@ -7,8 +7,21 @@
 <meta name="description" content="Planet Tomorrow is a survival shooter where you drive. Pilot a salvage rig across an abandoned, planet-sized World's Fair and collect ten pavilion stamps to get off the planet.">
 <link rel="stylesheet" href="/style.css">
 <link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
+<script src="/planettomorrow/nav.js" defer></script>
 </head>
 <body>
+<div class="pt-shell">
+<nav class="pt-nav" aria-label="Planet Tomorrow" data-current="home">
+  <a class="pt-nav-head" href="/planettomorrow/">Home</a>
+  <details class="pt-nav-group" data-group="patchnotes">
+    <summary>Patch Notes</summary>
+    <ul><li><a href="/planettomorrow/patchnotes/">All patch notes</a></li></ul>
+  </details>
+  <details class="pt-nav-group" data-group="blog">
+    <summary>Developer Blog</summary>
+    <ul><li><a href="/planettomorrow/blog/">All posts</a></li></ul>
+  </details>
+</nav>
 <main>
   <a href="/"><img class="studio-logo small" src="/img/strange-orbit-entertainment.webp" alt="Strange Orbit Entertainment" width="1400" height="394"></a>
   <div class="rule"></div>
@@ -42,10 +55,14 @@
 
     <h2>Patch notes</h2>
     <p>What changed in every build: <a href="/planettomorrow/patchnotes/">read the patch notes</a>.</p>
+
+    <h2>Developer blog</h2>
+    <p>Where the game stands and where it's going: <a href="/planettomorrow/blog/">read the developer blog</a>.</p>
   </div>
 
   <p class="back"><a href="/">&larr; Strange Orbit Entertainment</a></p>
 </main>
+</div>
 <footer>&copy; Strange Orbit Entertainment</footer>
 </body>
 </html>
