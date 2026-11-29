@@ -223,6 +223,9 @@ footer {
   flex: 1;
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
 .pt-shell main { min-width: 0; }
