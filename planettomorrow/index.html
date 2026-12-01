@@ -54,16 +54,13 @@
     <video src="/img/rig-parts.mp4" poster="/img/rig-parts-poster.webp" width="960" height="720" autoplay muted loop playsinline preload="auto" aria-label="The Breacher, the Deadeye and the Cutter on the garage turntable, swapping turrets, front mounts and drivetrains"></video>
     <figcaption>Every part bolts on where you can see it: turrets, front mounts and drivetrains on the Breacher, the Deadeye and the Cutter.</figcaption>
   </figure>
-  <script>
-    // Respect reduced motion: hold on the poster with controls instead of autoplaying.
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const v = document.querySelector(".shot video");
-      v.removeAttribute("autoplay"); v.pause(); v.controls = true;
-    }
-  </script>
-
     <h2>Hundreds of robots at once</h2>
     <p>The swarm comes by the hundreds: fast chasers, gunners that paint their lanes on the ground before they fire, and heavy bruisers that push. Every level-up deals three cards of skills and upgrades, and by the end of a run the rig plays nothing like it did at the start.</p>
+
+    <figure class="shot">
+      <video src="/img/swarm.mp4" poster="/img/swarm-poster.webp" width="960" height="540" autoplay muted loop playsinline preload="auto" aria-label="Gameplay in four zones, each with a different rig, driving through crowds of a hundred or more robots"></video>
+      <figcaption>Four zones, three rigs, and the crowd at its real size in late waves.</figcaption>
+    </figure>
 
     <h2>The fair fights back</h2>
     <p>The minibosses come from anywhere the fair had something to show off. Some are the attractions themselves: a jukebox, a claw machine, a high striker and a fortune-telling automaton have all decided the visitors have to go. Each pavilion ends with a boss that runs the place.</p>
@@ -82,6 +79,14 @@
   </div>
 
   <p class="back"><a href="/">&larr; Strange Orbit Entertainment</a></p>
+  <script>
+    // Respect reduced motion: hold every clip on its poster, with controls, instead of autoplaying.
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      for (const v of document.querySelectorAll(".shot video")) {
+        v.removeAttribute("autoplay"); v.pause(); v.controls = true;
+      }
+    }
+  </script>
 </main>
 </div>
 <footer>&copy; Strange Orbit Entertainment &middot; Contact: <a href="mailto:admin@astrangeorbit.com">admin@astrangeorbit.com</a></footer>
