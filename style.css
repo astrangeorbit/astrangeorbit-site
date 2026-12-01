@@ -361,8 +361,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .post ul.facts { margin-bottom: 16px; }
 
 /* Screenshots on the game page */
-.shot { margin: 40px auto; }
+.shot { margin: 24px 0 32px; }
 .shot img, .shot video { display: block; width: 100%; margin: 0 auto; height: auto; border: 3px solid var(--copper); border-radius: 6px; }
-.shot video { width: min(480px, 100%); }
 
 .shot figcaption { margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--limestone); }
