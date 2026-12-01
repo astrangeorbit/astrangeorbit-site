@@ -159,6 +159,9 @@ footer {
   color: var(--limestone);
 }
 
+footer p { margin: 0 auto; max-width: none; }
+footer .legal { margin-top: 8px; font-size: 0.75rem; letter-spacing: 0.04em; opacity: 0.8; }
+
 footer a { color: var(--brass); text-decoration: none; }
 footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: underline; }
 
