@@ -368,3 +368,9 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .shot img, .shot video { display: block; width: 100%; margin: 0 auto; height: auto; border: 3px solid var(--copper); border-radius: 6px; }
 
 .shot figcaption { margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--limestone); }
+
+/* YouTube link in the side nav and on the game page: the official red play-button mark. */
+.pt-nav-yt { display: flex; align-items: center; gap: 10px; }
+.pt-nav-yt img, .yt-link img { width: 28px; height: 28px; flex: none; }
+.yt-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ivory); text-decoration: none; font-weight: 600; }
+.yt-link:hover { color: var(--coral); }
