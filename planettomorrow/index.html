@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planet Tomorrow: The Grand Exposition | Strange Orbit Entertainment</title>
 <meta name="description" content="A survival shooter on wheels, set in an abandoned World's Fair the size of a planet, with a pavilion for every tourist world in the galaxy. Salvage rigs, hand-painted retrofuturist pavilions, and hundreds of robots at once.">
-<link rel="stylesheet" href="/style.css?v=9">
+<link rel="stylesheet" href="/style.css?v=10">
 <link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
 <script src="/planettomorrow/nav.js" defer></script>
 </head>
@@ -32,6 +32,14 @@
   <p class="tagline">A survival shooter on wheels, set in an abandoned World's Fair the size of a planet.</p>
   <p>The Galactic Wonders corporation once sold vacations to every corner of the galaxy. To show them all off, it turned an entire planet into a World's Fair: grand pavilions for its tourist worlds, from frozen glaciers and endless dunes to a menagerie of alien wildlife and a pavilion in orbit. Then the company walked away and left the robots running.</p>
   <p>Generations later, a crew of hired salvagers comes to strip the place for parts and crash-lands at guest check-in. The fair's transit line still runs, and the liner at Departures still boards passengers, but only with a stamp from all ten pavilions on a paper Travel Ticket. So the crew bolts guns to their salvage rigs and goes sightseeing.</p>
+
+  <figure class="shot trailer">
+    <button class="trailer-play" type="button" data-yt="QDYNHXSXPEM" aria-label="Play the Planet Tomorrow trailer (YouTube)">
+      <img src="/img/trailer-poster.webp" alt="" width="1280" height="720">
+      <img class="trailer-mark" src="/img/youtube.svg" alt="" width="96" height="96">
+    </button>
+    <figcaption>The trailer. <a href="https://youtu.be/QDYNHXSXPEM" target="_blank" rel="noopener">Watch it on YouTube</a>.</figcaption>
+  </figure>
 
   <div class="story">
     <h2>The whole galaxy on one planet</h2>
@@ -82,6 +90,17 @@
 
   <p class="back"><a href="/">&larr; Strange Orbit Entertainment</a></p>
   <script>
+    // The trailer loads nothing from YouTube until it is clicked; then the player replaces the poster.
+    for (const b of document.querySelectorAll(".trailer-play")) {
+      b.addEventListener("click", () => {
+        const f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0";
+        f.title = "Planet Tomorrow trailer";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        b.replaceWith(f);
+      });
+    }
     // The clips load nothing until scrolled into view (11 MB of video must not hold up the page),
     // then play muted while on screen. Reduced motion: posters with controls, never autoplaying.
     const clips = document.querySelectorAll(".shot video");

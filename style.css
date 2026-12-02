@@ -367,6 +367,14 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .shot { margin: 24px 0 32px; }
 .shot img, .shot video { display: block; width: 100%; margin: 0 auto; height: auto; border: 3px solid var(--copper); border-radius: 6px; }
 
+/* The trailer: a poster with YouTube's own play mark; the player loads on click. */
+.trailer .trailer-play, .trailer iframe { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 3px solid var(--copper); border-radius: 6px; overflow: hidden; background: #000; cursor: pointer; }
+.trailer .trailer-play img { border: 0; border-radius: 0; width: 100%; height: 100%; object-fit: cover; }
+.trailer .trailer-play .trailer-mark { position: absolute; left: 50%; top: 80%; width: clamp(52px, 11vw, 84px); height: clamp(52px, 11vw, 84px); transform: translate(-50%, -50%); filter: drop-shadow(0 4px 10px rgba(0,0,0,0.6)); transition: transform 0.15s ease; }
+.trailer .trailer-play:hover .trailer-mark, .trailer .trailer-play:focus-visible .trailer-mark { transform: translate(-50%, -50%) scale(1.1); }
+.trailer .trailer-play:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+.shot figcaption a { color: var(--brass); }
 .shot figcaption { margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--limestone); }
 
 /* YouTube link in the side nav and on the game page: the official red play-button mark. */
