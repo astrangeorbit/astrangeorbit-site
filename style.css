@@ -228,7 +228,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .pt-shell {
   flex: 1;
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
@@ -370,7 +370,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .shot figcaption { margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--limestone); }
 
 /* YouTube link in the side nav and on the game page: the official red play-button mark. */
-.pt-nav-yt { display: flex; align-items: center; gap: 10px; }
+.pt-nav-yt { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .pt-nav-yt img, .yt-link img { width: 28px; height: 28px; flex: none; }
 .yt-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ivory); text-decoration: none; font-weight: 600; }
 .yt-link:hover { color: var(--coral); }
