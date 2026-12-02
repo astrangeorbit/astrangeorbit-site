@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patch Notes | Planet Tomorrow: The Grand Exposition</title>
-<meta name="description" content="Build 0.3.4: Every story comic has been redrawn in the painted style and rewritten in natural dialogue, with new voice takes. New crews now pick their rig after the opening comic, and every comic plays on its own screen before the run loads.">
+<meta name="description" content="Build 0.4.0: The Transit Concourse is finished: the hyper-highway now ends at a real arrival terminal at the Hall of Automation. Every run now has a Threat Level, so the robots get tougher as you travel and the parts you earn grow with them.">
 <link rel="stylesheet" href="/style.css?v=7">
 <link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
 <script src="/planettomorrow/nav.js" defer></script>
@@ -30,12 +30,49 @@
   <div class="rule"></div>
 
   <nav class="builds" aria-label="Builds">
+    <a href="#v0-4-0">0.4.0</a>
     <a href="#v0-3-4">0.3.4</a>
     <a href="#v0-3-3">0.3.3</a>
     <a href="#v0-3-2">0.3.2</a>
     <a href="#v0-3-1">0.3.1</a>
     <a href="#v0-3-0">0.3.0</a>
   </nav>
+  <article class="notes" id="v0-4-0">
+    <p class="build">Build 0.4.0 &middot; December 1, 2026</p>
+    <h2>THE HIGHWAY IS OPEN</h2>
+    <p class="lead">The Transit Concourse is finished: the hyper-highway now ends at a real arrival terminal at the Hall of Automation. Every run now has a Threat Level, so the robots get tougher as you travel and the parts you earn grow with them.</p>
+    <section class="featured">
+      <h3>THREAT LEVEL</h3>
+      <p>Every run now has its own Threat Level, set by where it sits on the route: Sunward Lagoon's three subzones are 1, 2 and 3, and the Transit Concourse is 4. Robots start each run tougher the higher it is (25% more health for every level above 1), and their hits are set for the whole run instead of creeping up the longer you stay, so a long run no longer ends in one-shot hits. A replayed zone keeps its own level.</p>
+    </section>
+    <section class="featured">
+      <h3>POWER LEVEL AND REFORGE</h3>
+      <p>Parts you earn on a clear now drop at the run's Threat Level, shown as a number in a ring on every part card, bag slot and equipped slot. A turret's level adds 25% weapon and skill damage per level above 1; a front's and a drive's levels add hull to match the harder hits; each affix grows 10% per level. Higher levels also roll better grades more often. In the garage, REFORGE raises a part you love to the highest level you have cleared, keeping its grade, affixes and signature, for that slot's salvage.</p>
+    </section>
+    <section class="featured">
+      <h3>ARRIVING AT THE HALL OF AUTOMATION</h3>
+      <p>The highway no longer just stops at a wall. You drive under the gateway onto the arrival terminal: both tram tracks end on a great brass turntable with a tram waiting on it, a stone landing leads to the Hall's vehicle gate, and the terminal's terraced wings, spiral ramps and towers drop away on both sides toward the ground far below. The arrivals hall now wears the Hall of Automation's bottle green, and the view settles on the gate as it opens.</p>
+    </section>
+    <h4>COMBAT AND BALANCE</h4>
+    <ul class="facts">
+      <li>Robot health at the start of a run: x1 at Threat Level 1, +25% for each level above (x1.5 at Sunward Lagoon's third subzone, x1.75 on the Transit Concourse). Health still climbs with time during a run.</li>
+      <li>Robot hits: +8.75% for each Threat Level above 1, fixed for the whole run (they used to grow with time).</li>
+      <li>Part grade odds: Standard 70%, Tuned 25%, Exposition-Grade 5% at Threat Level 1, shifting toward 50% / 35% / 15% at the top level.</li>
+      <li>Reforge cost: 2 of the slot's salvage per level gained for a Standard part, 4 for Tuned, 6 for Exposition-Grade.</li>
+    </ul>
+    <h4>INTERFACE</h4>
+    <ul class="facts">
+      <li>Rig select: clicking a card (or left and right on a pad or keys) now only selects it; the card lifts and its driver speaks. One START button under the row starts the run with the selected rig.</li>
+    </ul>
+    <h4>AUDIO</h4>
+    <ul class="facts">
+      <li>The Cutter's engine is louder: Spiked Wheels +8 dB, Lug Wheels +6 dB.</li>
+    </ul>
+    <h4>KNOWN ISSUES</h4>
+    <ul class="facts">
+      <li>Threat Level and power level numbers are first values and have not been tuned in play yet; expect them to change.</li>
+    </ul>
+  </article>
   <article class="notes" id="v0-3-4">
     <p class="build">Build 0.3.4 &middot; December 1, 2026</p>
     <h2>THE STORY, RETOLD</h2>
