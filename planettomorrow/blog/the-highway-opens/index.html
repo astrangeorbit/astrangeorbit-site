@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Highway Opens | Planet Tomorrow Developer Blog</title>
+<meta name="description" content="Build 0.4.0: the Transit Concourse is finished, every story comic is redrawn and voiced, and a new Threat Level makes robots and gear grow along the route.">
+<link rel="stylesheet" href="/style.css?v=7">
+<link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
+<script src="/planettomorrow/nav.js" defer></script>
+</head>
+<body>
+<div class="pt-shell">
+<nav class="pt-nav" aria-label="Planet Tomorrow" data-current="blog">
+  <a class="pt-nav-head" href="/planettomorrow/">Home</a>
+  <details class="pt-nav-group" data-group="patchnotes">
+    <summary>Patch Notes</summary>
+    <ul><li><a href="/planettomorrow/patchnotes/">All patch notes</a></li></ul>
+  </details>
+  <details class="pt-nav-group" data-group="blog">
+    <summary>Developer Blog</summary>
+    <ul><li><a href="/planettomorrow/blog/">All posts</a></li></ul>
+  </details>
+</nav>
+<main>
+  <a href="/planettomorrow/"><img class="game-logo" src="/img/planet-tomorrow.webp" alt="Planet Tomorrow: The Grand Exposition" width="1100" height="532"></a>
+  <article class="post">
+    <p class="post-meta">Developer Blog &middot; December 2, 2026</p>
+    <h1 class="post-title">The Highway Opens</h1>
+    <p class="lead">Three days, four builds and about eighty commits since the last post. The Transit Concourse is finished, every story comic has been redrawn and voiced, and the robots finally get tougher the further the crew travels. Build 0.4.0 is the second milestone, and this is what went into it.</p>
+
+    <h2>Up the hyper-highway</h2>
+    <p>The last post ended on an idea we weren't ready to talk about. Here it is. The Transit Concourse, the stretch between one pavilion and the next, was going to be played on foot: a first-person fight through a station hall, with the crew out of their rigs. We built it and played it. The look held up, and walking around the fair at eye level was a real pleasure. But almost nothing else made sense on foot. The HUD, the upgrades and the whole reason to be a salvager in a rig all fell away. So we shelved it and kept what we'd learned.</p>
+    <p>What replaced it is the fair's hyper-highway: a moving walkway the width of a motorway, raised high above the fair on slim pylons, that once carried guests from pavilion to pavilion while the exhibits rushed by below. The rig fights on the moving deck, and over the guardrail the whole fair streams past, fast and a little out of focus.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/highway-swarm.webp" alt="The Breacher in a crowd of robots on the hyper-highway, an explosion breaking up the pack beside the tram tracks while the freight sled rides the green belt" width="1400" height="787" loading="lazy">
+      <figcaption>The Breacher breaking up a pack on the highway, with the freight sled riding alongside.</figcaption>
+    </figure>
+
+    <p>Kills don't count for anything here. A gauge fills only as the rig gains ground, so the run is about getting through, not about clearing a room. The robots come mostly from ahead and block the lanes. Trams still run the two centre tracks, one each way, and a coral warning flashes down the track a moment before one arrives. A tram flattens robots as happily as it flattens a rig, so the tracks are a shortcut and a trap at the same time.</p>
+    <p>The highway has its own crew of robots, too, all of them fair machinery that never stopped working: a floor-polisher that runs in packs, a searchlight cart that paints a lane with its lens and then fires down it, and a steamroller that lumbers along until it lines up and rolls. The same three will be waiting in the Hall of Automation.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/express-freight.webp" alt="The Breacher parked in the freight sled's green ring on the highway while the crew cuts the load free" width="1400" height="787" loading="lazy">
+      <figcaption>Cutting the Express freight loose.</figcaption>
+    </figure>
+
+    <p>Every concourse gets an optional objective of its own. This one is the Express freight: a cargo sled on a faster belt down one lane that overtakes the rig a few times a run. Pull alongside, hold position in its ring for six seconds while the crew cuts the load free, and the crates spill across the deck. Finish it and the clear pays a second part.</p>
+
+    <h2>Arriving somewhere</h2>
+    <p>Our first arrival was a wall. The highway ran up to the Hall of Automation's gate and simply stopped, and it looked exactly like that. A road that just ends doesn't feel like arriving anywhere.</p>
+    <p>The rebuilt arrival treats the end of the highway as the top of a building. Both tram tracks finish on a big brass turntable with a tram waiting on it, a stone landing runs up to the Hall's vehicle gate, and on either side the terminal drops away in terraces, spiral ramps and towers toward the ground far below. The camera settles on the gate as it opens, and the next pavilion is on the other side.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/arrival-terminal.webp" alt="The arrival terminal at the Hall of Automation: a brass turntable at the end of the tram tracks with a tram on it, a stone landing, the vehicle gate, and terraced bottle-green wings on both sides" width="1400" height="787" loading="lazy">
+      <figcaption>The end of the line: the turntable, the landing and the Hall of Automation's gate.</figcaption>
+    </figure>
+
+    <p>We also wrote down everything that went wrong on the way to this version. There are eight more concourses to build, and we'd rather not learn the same lessons eight more times.</p>
+
+    <h2>The story, retold</h2>
+    <p>Last time we said the story pages were stiff and the crew didn't sound like hard-bitten salvagers. Every comic has now been redrawn as larger painted panels and rewritten so the crew talks like people. Every line is voiced, a narrator sets the scene, and two new comics close out the Pavilion Director's fall and the arrival at the Hall of Automation.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/comic-crew.webp" alt="Comic panel: the six salvagers standing on the highway's on-ramp at sunset, the deck stretching away behind them" width="1189" height="1323" loading="lazy" style="max-width: 620px">
+      <figcaption>The crew on the on-ramp, from the Transit Concourse's opening comic.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/comic-breacher.webp" alt="Comic panel: the Breacher's driver on the beach in close-up, the crashed ship smoking in the background" width="1189" height="1323" loading="lazy" style="max-width: 620px">
+      <figcaption>The Breacher's driver at the crash site, from the redrawn opening.</figcaption>
+    </figure>
+
+    <p>A new game also asks a question it never used to: which rig? After the opening comic, the three drivers line up with their machines, each says a line over the radio, and the first run starts with whichever one gets picked.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/rig-select.webp" alt="The rig select screen: the Breacher, the Deadeye and the Cutter on three cards with their drivers standing behind them, the Deadeye's card lit" width="1400" height="787" loading="lazy">
+      <figcaption>Three drivers, three rigs.</figcaption>
+    </figure>
+
+    <h2>Robots that grow with the trip</h2>
+    <p>This was the biggest problem in the game. Every part dropped at the same strength no matter where it came from, and the robots started every run at the same strength too. The rig kept getting stronger through the Workshop and the mastery trees, so the game was going to get easier the further the crew travelled. Meanwhile, a long run on the first zone still ended in one-hit kills, because the robots' hits kept climbing for as long as the run went on.</p>
+    <p>The fix is a single number, the Threat Level, set by where a run sits on the route. Sunward Lagoon's three zones are 1, 2 and 3, the Transit Concourse is 4, and the Departures Terminal at the very end will be 40. Robots start each run tougher the higher it is, and their hits are now fixed for the whole run instead of growing with time, which ends the one-shot problem. Parts drop at the level of the run that paid them, shown in a ring on every card, and a turret's level scales its damage to keep up. A favourite part doesn't have to be left behind, either: the garage can reforge it up to the highest level cleared, keeping everything that made it a favourite.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/power-level-payout.webp" alt="The Transit Concourse clear panel: three part cards to pick from, each with a power level 4 badge, and a second pick earned for cutting the freight loose" width="1400" height="787" loading="lazy">
+      <figcaption>A Transit Concourse clear. Every part pays out at power level 4.</figcaption>
+    </figure>
+
+    <p>These are first numbers. They haven't been tuned in real play yet, so expect them to move.</p>
+
+    <h2>What isn't good enough yet</h2>
+    <ul class="facts">
+      <li><strong>The sound problem at the end of the first zone.</strong> Still open, and still not something we can make happen ourselves. If it happens, tell us exactly what was on screen.</li>
+      <li><strong>Skill effects.</strong> They still look plainer than the world around them.</li>
+      <li><strong>Rig damage.</strong> A rig still only smokes when it's hurt. Plates hanging off and parts falling away are on the list.</li>
+      <li><strong>Heavy minibosses</strong> still move more softly than big metal bodies should.</li>
+      <li><strong>The new balance</strong> needs real hours on it before we trust it.</li>
+    </ul>
+
+    <h2>What's next</h2>
+    <p>Stamp number two. The Hall of Automation is where Galactic Wonders showed off its machines, and its three zones run from the Assembly Yards through the Robot Parade Grounds to the Showroom Floor and Hall. It also gets a new palette: the same fair, but in bottle green, walnut and brass, with the Lagoon's turquoise left behind.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-highway-opens/hall-of-automation-concept.webp" alt="Concept art of the Hall of Automation: a bottle-green and brass exhibition hall with a gear crest, the Breacher in the middle of a calm stone floor" width="1400" height="787" loading="lazy">
+      <figcaption>Concept art for the Hall of Automation's palette.</figcaption>
+    </figure>
+
+    <p>The patch notes have every detail of every build. If you're playing the friends builds, keep the reports coming. The one-hit kills at level 30 came from one of them, and they're what started the Threat Level work.</p>
+  </article>
+  <p class="back"><a href="/planettomorrow/blog/">&larr; Developer Blog</a></p>
+</main>
+</div>
+<footer><p>&copy; 2026 Strange Orbit Entertainment. All rights reserved. &middot; Contact: <a href="mailto:admin@astrangeorbit.com">admin@astrangeorbit.com</a></p><p class="legal">Planet Tomorrow&trade;, The Grand Exposition&trade; and Strange Orbit&trade; are trademarks of Strange Orbit Entertainment.</p></footer>
+</body>
+</html>
