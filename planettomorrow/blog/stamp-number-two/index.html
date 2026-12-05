@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stamp Number Two | Planet Tomorrow Developer Blog</title>
+<meta name="description" content="Build 0.2.0: the Hall of Automation plays start to finish, from concept art to the game. Plus the night highway to the Menagerie Dome, and a first look at the Rigger, the fourth rig.">
+<link rel="stylesheet" href="/style.css?v=10">
+<link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
+<script src="/planettomorrow/nav.js" defer></script>
+</head>
+<body>
+<div class="pt-shell">
+<nav class="pt-nav" aria-label="Planet Tomorrow" data-current="blog">
+  <a class="pt-nav-head" href="/planettomorrow/">Home</a>
+  <details class="pt-nav-group" data-group="patchnotes">
+    <summary>Patch Notes</summary>
+    <ul><li><a href="/planettomorrow/patchnotes/">All patch notes</a></li></ul>
+  </details>
+  <details class="pt-nav-group" data-group="blog">
+    <summary>Developer Blog</summary>
+    <ul><li><a href="/planettomorrow/blog/">All posts</a></li></ul>
+  </details>
+  <a class="pt-nav-head pt-nav-yt" href="https://www.youtube.com/@PlanetTomorrowGame" target="_blank" rel="noopener"><img src="/img/youtube.svg" alt="" width="28" height="28">YouTube Channel</a>
+</nav>
+<main>
+  <a href="/planettomorrow/"><img class="game-logo" src="/img/planet-tomorrow.webp" alt="Planet Tomorrow: The Grand Exposition" width="1100" height="532"></a>
+  <article class="post">
+    <p class="post-meta">Developer Blog &middot; December 5, 2026</p>
+    <h1 class="post-title">Stamp Number Two</h1>
+    <p class="lead">The last post ended at the Hall of Automation's gate. Three builds later, the Hall plays start to finish: a yard that's still building robots, a parade that never stopped, and a museum full of the machines that built the fair. Bring down the Prototype at the end and the second stamp goes on your Travel Ticket. That's why this build is 0.2.0. It also opens a night run on the highway to the Menagerie Dome, and at the end there's a first look at the Rigger, the fourth rig.</p>
+
+    <h2>Why it's 0.2.0</h2>
+    <p>The version number now counts stamps. Two of the ten pavilions are complete, so this is 0.2.0. It briefly went out as 0.5.0 under the old numbering, and every older build in the patch notes has been renumbered to match. From here on, the first number goes up when a pavilion is finished.</p>
+
+    <h2>The Assembly Yards</h2>
+    <p>Galactic Wonders built the Hall of Automation to show off its machines. Nobody told the machines to stop. The Hall's outdoor yard is still running four production lines, and each one is still turning out robots.</p>
+    <p>The job is to shut them down. Each line has a switch tower, and holding the ring at a tower cuts it. Robots only pour off the lines that are still running, so every line you cut makes the yard a little quieter, and it goes visibly dark. Cutting the third line wakes the lines' guard.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/assembly-line-cut.webp" alt="The Breacher parked in the glowing ring around a switch tower in the Assembly Yards, cutting production line 3, while robots roll off the line's round brass pads toward it" width="1400" height="788" loading="lazy">
+      <figcaption>Holding the ring at a switch tower to shut down line 3. The round pads are where the line's robots come out.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/mainframe-fight.webp" alt="The Breacher in the Assembly Yards facing the Mainframe, a hovering computer cabinet with saw arms, while a swarm of robots closes in" width="1400" height="788" loading="lazy">
+      <figcaption>The Mainframe comes out to guard the last line.</figcaption>
+    </figure>
+
+    <p>That guard is the Mainframe, a hovering computer cabinet with saw arms. It throws punch-card volleys, tape reels and ticker lanes, and the last tower stays locked until it falls. Two new robots work the yard alongside it: a welding cart that patches up damaged robots around it, and the Foreman, who blasts a sonic cone out of a megaphone arm. Kill the welder first.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/mainframe-concept.webp" alt="Concept art of the Mainframe: a drum-shaped ivory and bottle-green computer with glowing amber buttons, tape reels, a punch-card slot, a saw-blade arm and a ring of hover jets" width="1000" height="914" loading="lazy" style="max-width: 560px">
+      <figcaption>The Mainframe's concept art. Every bespoke model in the game starts as a painting like this one and has to be approved before it's built in 3D.</figcaption>
+    </figure>
+
+    <h2>The Robot Parade Grounds</h2>
+    <p>Every World's Fair needs a welcome parade, and this one is still going. Six floats roll out of the roundhouse barn, three at a time, and lap the route dropping fresh robots wherever they go. The job is to wreck all six.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/floats-concept.webp" alt="Concept art of five parade floats in ivory, bottle green and brass: a rocket, a globe, an atom, a finned car under a glass dome, and a monorail" width="1400" height="933" loading="lazy">
+      <figcaption>Floats from the concept sheet: the fair's best ideas, on wheels and armed.</figcaption>
+    </figure>
+
+    <p>Floats are solid. They shove your rig aside. The first version had them dropping robots off their tails, which meant you spent the run chasing the parade from behind. Now most packs land on the route ahead of a float. A float under fire launches a pack off its nose, with a landing warning, and brakes down to robot pace, so the fight comes to you.</p>
+    <p>The parade has a drummer, too. The pace-setter rolls along on a bass drum and beats it, and every robot near it marches faster. Break it first.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/pace-setters.webp" alt="Four pace-setter robots, striped ivory and green with plumed helmets, each rolling on a bass drum, lined up in front of the Breacher" width="1400" height="788" loading="lazy">
+      <figcaption>Four pace-setters, lined up for inspection.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/pace-setter-concept.webp" alt="Concept art of the pace-setter: a striped robot drum major with a crested brass helmet, red visor and mallet arms, standing on a bass drum painted with a star" width="1000" height="1333" loading="lazy" style="max-width: 460px">
+      <figcaption>And where the pace-setter started.</figcaption>
+    </figure>
+
+    <p>Clear the track and the Grand Marshal rides out last and alone: an atomic streamliner with a cowcatcher plough on the front. If you've unlocked the bonus objective by then, keep an eye out for the runaway prize float. Catch it and the clear pays an extra pick.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/grand-marshal.webp" alt="The Grand Marshal up close: a cream and green streamliner on treads with a glass dome on top, a single headlamp and a cowcatcher plough" width="1400" height="788" loading="lazy">
+      <figcaption>The Grand Marshal, parked between laps.</figcaption>
+    </figure>
+
+    <h2>The Museum and Showroom</h2>
+    <p>The Hall's third zone is the one we're proudest of. Inside, the museum has become a shrine. The great industrial machines that built Planet Tomorrow stand on plinths in four galleries, and the robots have been worshipping them.</p>
+    <p>The galleries are a chain, each one sealed by a showroom shutter. Drive into one and its headliner powers up, rolls down its plinth steps and fights you on the open floor while its own family of robots pours out of the gallery hatches. Each one fights differently. The Tunnel Borer charges down lanes, the Pile Driver drives rows of piles and slams the floor, the Dredger lobs debris and sends out silt surges, and the Track-Layer lays rail and swings its crane. Bring one down and the far shutter rolls up on the next. The empty plinth stays behind, and it makes good cover to kite around.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/headliners-concept.webp" alt="A concept sheet of museum exhibits grouped by gallery: Earthworks with a tunnel borer and an ore cart, Structures with a pile driver and a hopper, Waterworks with pumps and valves, and Transit with a rail car and a curve of track" width="1024" height="1536" loading="lazy" style="max-width: 520px">
+      <figcaption>The four galleries were planned around four kinds of industry: Earthworks, Structures, Waterworks and Transit.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/tunnel-borer.webp" alt="Inside the first gallery: the Breacher shells a pack of robots next to the Tunnel Borer's empty plinth while the Tunnel Borer itself, a long drilling machine on treads, swings round toward it" width="1323" height="742" loading="lazy">
+      <figcaption>Gallery 1, Earthworks. The Tunnel Borer is off its plinth and lining up a charge.</figcaption>
+    </figure>
+
+    <p>There's a bonus objective here too: a sales vault in the pillared hall. Cutting into it pays an extra part pick, but it trips the showroom alarm, and security comes running.</p>
+
+    <h2>The Prototype</h2>
+    <p>Past the fourth gallery is the rotunda, and the robots' idol: the Prototype. It stands on a spinning turntable you can drive onto. It sweeps lanes as the disc turns, slams, swings its bucket, strikes with its spotlights, and calls its botched display copies down off the stands around the room.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/prototype-concept.webp" alt="Concept art of the Prototype: a towering ivory, bottle-green and brass machine on a lit, striped turntable, with a bucket-wheel chest, a tracked boom on one side, a crane arm on the other and a crown of spotlights" width="1200" height="800" loading="lazy">
+      <figcaption>The Prototype's concept: a little of every machine in the museum, on a showroom turntable.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/prototype-fight.webp" alt="The Prototype on its green and ivory turntable firing a blazing spotlight beam across the rotunda, the Breacher at the turntable's edge and a botched display copy behind it" width="1072" height="603" loading="lazy">
+      <figcaption>The same machine in the rotunda, mid-sweep.</figcaption>
+    </figure>
+
+    <p>In the first version it went down too quickly. It was falling faster than the headliners guarding the galleries in front of it, which is backwards for the boss of a pavilion. It now has more hull, and the fight runs about two and a half minutes for a rig geared for the Hall. That's long enough for the turntable spins and the display copies to come into play. When it falls, the Hall's stamp terminal lights up. Park in front of it and you hold two of the ten stamps.</p>
+
+    <h2>The story, continued</h2>
+    <p>Every zone in the Hall has painted, voiced comics to open and close it. The last one, the Museum and Showroom's ending, went in with this build. The crew leave the Prototype on its altar and head back out to the highway.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/comic-museum-opening.webp" alt="Comic page: the six salvagers walk into the museum's showroom hall, with exhibits on plinths, a sunburst emblem over the far arch and their rigs parked in the foreground" width="1189" height="1323" loading="lazy" style="max-width: 620px">
+      <figcaption>The crew walk into the showroom, from the Museum and Showroom's opening.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/comic-museum-ending.webp" alt="Comic page: two of the crew in the rotunda after the fight, one shouldering a hammer, the other with arms folded" width="1189" height="1321" loading="lazy" style="max-width: 620px">
+      <figcaption>After the Prototype, from the Hall's closing comic.</figcaption>
+    </figure>
+
+    <h2>The night highway</h2>
+    <p>The Hall's stamp also opens the road onward. The second Transit Concourse runs from the Hall of Automation to the Menagerie Dome, the last of the Welcome Center's three pavilions, and it's finished and playable at Threat Level 8.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/menagerie-key-art.webp" alt="Key art of the Menagerie Dome's interior: a glass-roofed garden in sage, ivory and brass, with planted islands, glowing globe lamps, a crested mechanical lizard on a plinth and the Breacher on the path" width="1400" height="788" loading="lazy">
+      <figcaption>The Menagerie's key art. After the Hall's bottle green, the palette moves to sage.</figcaption>
+    </figure>
+
+    <p>The Menagerie was the fair's zoo, but nothing in it was ever alive. Its creatures are animatronic exhibits, which makes them part of the robot family. That gave us a rule for every concourse from here on: a highway's robots are the first robots of the pavilion it leads to. The floor-polisher, the searchlight cart and the steamroller came off the first highway and went on to work in the Hall. On this one, the first third of the run throws the Hall's robots at you, and then the Menagerie's take over.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/menagerie-billboard.webp" alt="A retro billboard reading Meet the hoppers, the lizards and the crabs, showing three animatronic robot creatures on display in front of a crowd of 1950s visitors" width="1400" height="467" loading="lazy">
+      <figcaption>One of the Menagerie's billboards along the highway. These are the new robots.</figcaption>
+    </figure>
+
+    <p>There are three of them. The pogo hopper bounces along on its spring and fills out the packs. The crested lizard is a lane threat, with fin blades that glow. The gate crab is new for us. It's a roadblock: it races out ahead of your rig, parks, and fills a coral circle on the deck. Then it holds a STOP field that slows anything inside it to under half speed. On a run that's all about gaining ground, that hurts.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/night-highway-fight.webp" alt="The Breacher fighting a pack on the night highway: a burst of damage numbers and an explosion beside the tram tracks, coral warning lines running down the track behind it" width="1400" height="788" loading="lazy">
+      <figcaption>A pack on the night deck, with a tram warning lit down the track.</figcaption>
+    </figure>
+    <p>The run is at night. Under a moonlit sky, the guardrail globes, the trams, the gate lamps and the robots' own lights do most of the work, and the coral warnings stay hot on the deck. Even the land streaming past below has been repainted at night.</p>
+    <p>The bonus objective is a spill. A Menagerie transport up ahead has shed six specimen pods across the deck. Park in a pod's ring for a moment and the crew winch it aboard. Miss one and it falls behind the camera, but the transport sheds it again on its next pass. Bring in all six for the extra pick.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/night-highway-pods.webp" alt="The Breacher parked in a glowing green ring around a specimen pod on the night highway, more pods in rings up the deck, a gate crab's roadblock circle ahead and coral tram warnings down the tracks" width="1400" height="788" loading="lazy">
+      <figcaption>Winching a pod aboard. Two more wait up the deck, and a gate crab is setting up a roadblock between them.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/dome-concept.webp" alt="Concept art of the Menagerie Dome's entrance: a great geodesic glass dome in pale sage and ivory panels on brass ribs, over a fan-shaped entrance arch with passenger doors and a rig gate" width="1200" height="800" loading="lazy">
+      <figcaption>The end of the line: the base of the Menagerie Dome, the biggest single model in the game so far.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/dome-arrival.webp" alt="The end of the night run: the tram turntable and stone landing in front of the Menagerie Dome's entrance, terraced planted wings on both sides, billboards on the wings and the glass dome rising behind" width="1400" height="788" loading="lazy">
+      <figcaption>The arrival. When you clear the run, the camera holds on the gate while the shutter rolls up, then pulls back to show the dome.</figcaption>
+    </figure>
+
+    <p>Last time we wrote down everything that went wrong on the first highway, and it paid off. Almost everything this concourse needs already existed. The terminal, the turntable, the booths and the railings are the first highway's models, recoloured sage, and the new art went where it counts: the dome, the robots, a handful of Menagerie props and the billboards. We'll keep going like this. Every zone now starts by checking what we've already built.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/menagerie-posters.webp" alt="Four mid-century travel posters for the Menagerie Dome: Meet the creatures of a hundred worlds, Stroll the Aviary Walk, Feeding time is fun time, and Safe, gentle, automatic" width="1400" height="467" loading="lazy">
+      <figcaption>Galactic Wonders' posters for the Menagerie. Read the last one again once you've met the crabs.</figcaption>
+    </figure>
+
+    <h2>Balance, again</h2>
+    <p>Last time we said the Threat Level numbers were first guesses. They were, and the Hall found the problem quickly. Robots get stronger the longer a run goes, and that climb used to be multiplied by the Threat Level. At levels 5, 6 and 7, late fights snowballed far past anything your gear could keep up with. Now the climb is the same every minute in every zone. The Threat Level still sets how tough robots start, and it still sets the power level of the parts you earn.</p>
+    <p>The Cutter and the Deadeye were also tearing through the Museum's headliners in 12 to 24 seconds, against one to two minutes for the Breacher. Their damage to minibosses and bosses now matches the Breacher's. Their damage to the swarm is unchanged, so they still feel like themselves in a crowd.</p>
+    <p>One smaller change applies everywhere: bonus objectives now unlock one minute after you leave the safe area, and their plaque and pointer stay hidden until then. The first minute of a run is for getting your bearings.</p>
+
+    <h2>What isn't good enough yet</h2>
+    <ul class="facts">
+      <li><strong>Frame rate in the Museum.</strong> It can dip in the busier gallery fights.</li>
+      <li><strong>The Prototype can hide your rig.</strong> On the far side of the turntable, the boss stands between the camera and you.</li>
+      <li><strong>The Hall's balance is new.</strong> The Threat Level changes and the headliners haven't had many hours on them yet. Expect numbers to move.</li>
+    </ul>
+
+    <h2>Under way: the Rigger</h2>
+    <p>The Hall's stamp will also unlock a fourth member of the crew. The Rigger is the crew's engineer: a huge walrus in lichen-green workwear, with a sentry gun in one hand and two more on a rack on his back.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/rigger-driver.webp" alt="Character art of the Rigger's driver: a broad walrus engineer in olive workwear and an orange scarf, carrying a tripod sentry gun with two more on a backpack rack" width="545" height="850" loading="lazy" style="max-width: 380px">
+      <figcaption>The Rigger's driver.</figcaption>
+    </figure>
+
+    <p>The first three rigs all win by moving. The Breacher pushes in, the Deadeye kites, the Cutter dives in and out. The Rigger builds a kill zone and fights from inside it. It's still an autoshooter, so nothing gets pressed but dodge. While robots are close, a crane on the rig plants a sentry beside it every couple of seconds, up to three at a time. Its blast walls fence packs off, and the way to play it is to drive loops through your own defences.</p>
+    <p>The obvious trap with turrets is that they only work if you stand still, and standing still gets you killed in this game. So the sentries follow you. Leave one more than 20 metres behind and it folds up and gets winched back onto the rack, ready to plant again. Drive past one of your own sentries and it gets a quick repair and fires faster for a few seconds. Holding ground pays, and so does moving.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/rigger-rig.webp" alt="Concept art of the Rigger's rig: a low, wide olive-green six-wheeled hauler with an orange crew band on its cab roof, a scowling armoured visor, three twin-barrel sentries folded into cradles on the flatbed and a crane boom folded along one side, shown whole and with its swappable parts lifted off" width="1400" height="700" loading="lazy">
+      <figcaption>The rig: the lowest and widest of the four, with the sentries folded flat in their cradles. On the right, the parts that swap.</figcaption>
+    </figure>
+
+    <p>The rig is a heavy six-wheeled hauler, with a cab big enough for a very large walrus and a flatbed carrying the sentry rack. It's the slowest of the four rigs, but it doesn't slide. Like every rig, its parts swap, and you can see each swap on the rig.</p>
+    <ul class="facts">
+      <li><strong>The rack</strong> decides what the sentries are. There are twin-gun autocannons, squat rocket pods that hit the thickest part of a pack, and heat-ray dishes that lock onto one target and ramp up the longer they hold, for minibosses and bosses.</li>
+      <li><strong>The crane</strong> plants every sentry, and its tool changes what else it does. The Wall Layer drops blast walls across incoming packs. The Welder Boom patches sentries and walls back to full. The Tripwire Spool strings a glowing cable between sentries that cuts and slows anything that crosses it.</li>
+      <li><strong>The wheels</strong> are either chunky truck wheels or iron grouser drums with four hydraulic outrigger legs. Stop for a moment on the grousers and the legs stamp down: the rig braces, takes less damage, and the sentries nearby fire faster.</li>
+    </ul>
+
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/rigger-sentries.webp" alt="Concept sheet of the Rigger's three sentries, each shown folded for the rack and standing on its tripod: a twin-barrel autocannon, a honeycomb rocket pod and a ray-gun dish" width="1000" height="1500" loading="lazy" style="max-width: 460px">
+      <figcaption>The three sentries, folded for the rack and set up on their tripods.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="/img/blog/the-hall-of-automation/rigger-booms.webp" alt="Concept sheet of the Rigger's three crane booms, each shown folded and unfolded: the Wall Layer carrying a wall panel, the Welder Boom with gas bottles and a torch, and the Tripwire Spool with a cable drum" width="1200" height="800" loading="lazy">
+      <figcaption>The three crane booms, folded and reaching out. All three plant sentries with the same hook.</figcaption>
+    </figure>
+
+    <p>The Rigger's six skills, its 30-node mastery tree and every piece of its concept art are signed off. Next it gets built in 3D, then put into the game. Its numbers are first guesses until we've played it. One keystone we're looking forward to testing is One Big Gun: a single sentry, twice the size, with three and a half times the damage.</p>
+
+    <h2>What's next</h2>
+    <p>Get the Rigger built, then on into the Menagerie Dome itself: the Aviary Walk, the Habitat Rings and the Grand Enclosure.</p>
+    <p>The patch notes have every detail of the Hall's three builds. If you're playing the friends builds, the Hall is the newest and roughest part of the game, so it's where your reports will help most.</p>
+  </article>
+  <p class="back"><a href="/planettomorrow/blog/">&larr; Developer Blog</a></p>
+</main>
+</div>
+<footer><p>&copy; 2026 Strange Orbit Entertainment. All rights reserved. &middot; Contact: <a href="mailto:admin@astrangeorbit.com">admin@astrangeorbit.com</a></p><p class="legal">Planet Tomorrow&trade;, The Grand Exposition&trade; and Strange Orbit&trade; are trademarks of Strange Orbit Entertainment.</p></footer>
+</body>
+</html>
