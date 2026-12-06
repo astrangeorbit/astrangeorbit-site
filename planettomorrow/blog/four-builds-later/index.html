@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four Builds Later | Planet Tomorrow Developer Blog</title>
+<meta name="description" content="Builds 0.2.1 to 0.2.4: the Rigger goes from concept art to a finished class, kills stop healing, the Codex opens, Sunward Lagoon gets new minibosses, and a first look inside the Menagerie Dome.">
+<link rel="stylesheet" href="/style.css?v=10">
+<link rel="preload" href="/fonts/grand_exposition_sign.otf" as="font" type="font/otf" crossorigin>
+<script src="/planettomorrow/nav.js" defer></script>
+</head>
+<body>
+<div class="pt-shell">
+<nav class="pt-nav" aria-label="Planet Tomorrow" data-current="blog">
+  <a class="pt-nav-head" href="/planettomorrow/">Home</a>
+  <details class="pt-nav-group" data-group="patchnotes">
+    <summary>Patch Notes</summary>
+    <ul><li><a href="/planettomorrow/patchnotes/">All patch notes</a></li></ul>
+  </details>
+  <details class="pt-nav-group" data-group="blog">
+    <summary>Developer Blog</summary>
+    <ul><li><a href="/planettomorrow/blog/">All posts</a></li></ul>
+  </details>
+  <a class="pt-nav-head pt-nav-yt" href="https://www.youtube.com/@PlanetTomorrowGame" target="_blank" rel="noopener"><img src="/img/youtube.svg" alt="" width="28" height="28">YouTube Channel</a>
+</nav>
+<main>
+  <a href="/planettomorrow/"><img class="game-logo" src="/img/planet-tomorrow.webp" alt="Planet Tomorrow: The Grand Exposition" width="1100" height="532"></a>
+  <article class="post">
+    <p class="post-meta">Developer Blog &middot; December 6, 2026</p>
+    <h1 class="post-title">Four Builds Later</h1>
+    <p class="lead">The last post ended with the Rigger as a stack of concept art and a promise. Since then there have been four builds. The Rigger is built, playable and finished. Kills don't heal any more. Sunward Lagoon's minibosses have been torn down and rebuilt. There's a new book on the title menu that records every robot you meet. And we've started on the inside of the Menagerie Dome, which is full of mechanical birds.</p>
+
+    <h2>The Rigger, built</h2>
+    <p>Last time the Rigger was a walrus engineer and a list of ideas. Build 0.2.1 put him in the game. His armoured truck doesn't fire from its own collar like the other rigs. It carries a rack of sentry guns in cradles on the flatbed, and a crane swings them out, plants them on the floor near the fight and fetches them back when you drive off. Each sentry keeps firing on its own while it's down.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/rigger-overcharge.webp" alt="The Rigger's olive six-wheeled truck on Fountain Plaza with two sentries planted beside it, all three firing into packs of robots in bursts of white muzzle flash and damage numbers" width="960" height="540" loading="lazy">
+      <figcaption>Overcharge going off: two planted sentries and the truck all firing at once.</figcaption>
+    </figure>
+
+    <p>The first worry with turrets was always that they'd reward parking, and parking gets you killed in this game. That held up in play. Sentries left behind fold up and get winched home, and driving past one of your own gives it a burst of faster fire, so the Rigger plays best on loops through its own defences.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/rigger-garage.webp" alt="The garage with the Rigger's truck on the turntable, its crane raised, the paperdoll slots reading Rack, Boom and Drive, and a Twin Gun Rack part card open on the right" width="1400" height="788" loading="lazy">
+      <figcaption>The Rigger in the garage. Its slots are a rack, a boom and a drive, and every swap shows on the truck.</figcaption>
+    </figure>
+
+    <p>He's unlocked by the Hall of Automation's stamp, and the Museum and Showroom's ending comic now has a page for him. A newly unlocked rig also starts at your level, so nobody has to grind a fourth rig up from scratch to try it.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/rigger-reveal.webp" alt="Comic panel at night: the Rigger's olive truck parked on a moonlit boardwalk beside a tripod sentry and a coil of cable, a lit billboard behind it" width="1000" height="1111" loading="lazy" style="max-width: 560px">
+      <figcaption>The reveal panel. Out of the Hall's spare parts, the Rigger built himself a rig.</figcaption>
+    </figure>
+
+    <p>Build 0.2.3 finished the job. Each of his six skills now has three modifiers to draft, and each of the three sentry racks has five. Some of the rack modifiers only show up once you've taken the skill they build on, so a run leans one way as it goes. A Twin Gun Rack with Fort Up can roll Murder Holes, and then the sentries inside the ring fire 40% faster. A Rocket Pod Rack with Decoy Beacon can roll Target Paint, and every salvo lands on the beacon. His parts roll four affixes of their own too, including a rare fourth sentry cradle. He also stopped borrowing other rigs' sounds. The crane whirs, the sentries thump down and latch, the winch reels them in and the welder crackles.</p>
+
+    <h2>Kills don't heal any more</h2>
+    <p>The Rigger found a hole in the Workshop within a day. Two Workshop nodes gave you a little hull back for every robot destroyed. That was fine on a rig that kills one robot at a time. With three sentries planted and a full pack walking into them, it out-healed the pack: the hull bar went up while robots were hitting you. Build 0.2.2 took it out. Salvage Seals now makes repair kits heal more, Scrap Armor keeps its damage reduction, and real healing comes from repairing hull over time.</p>
+
+    <h2>The Codex</h2>
+    <p>There are 41 kinds of robot in the game now, and nowhere to look them up. Build 0.2.4 adds the Codex, a book on the title menu with three tabs: swarm robots, minibosses and bosses. A robot gets its page the first time it shows up in one of your runs, with the place you met it. Nothing is shown before then, so the book also shows how far you've got.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/codex-book.webp" alt="The Codex open on a desk at the Minibosses tab: a grid of portraits in brass frames, each marked New, with tabs down the right edge of the book" width="1400" height="788" loading="lazy">
+      <figcaption>The Minibosses tab, with everything met so far.</figcaption>
+    </figure>
+
+    <p>Scrap enough of a robot and its page fills in: 50 of a swarm robot, or a single miniboss or boss. Then it tells you how the robot fights, with a symbol and a plain line on what to do about it, plus a tip and a short maintenance note. The page shows the robot itself, turning on a plinth.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/codex-entry.webp" alt="A learned Codex page: the Concession Barker, a popcorn cart robot, on a brass turntable plinth in a teal workshop, beside a clipboard listing how it fights, a tip and its maintenance notes" width="1400" height="788" loading="lazy">
+      <figcaption>The Concession Barker's page. "Never stand in front of it" is good advice for most of this fair.</figcaption>
+    </figure>
+
+    <h2>Sunward Lagoon's minibosses, rebuilt</h2>
+    <p>The minibosses in the first pavilion were the oldest things in the game, and it showed. They were soft, rigged bodies running borrowed animations, and next to the Hall's headliners they looked cheap. So they were redone from scratch. Each one started as new concept art of a fair attraction gone wrong, was built in 3D and cut into moving parts, and was given real lamps that light the floor around it.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/barker-concept.webp" alt="Concept art of the Concession Barker: a teal and ivory popcorn cart on spoked wheels, with a round robot body, a brass megaphone arm, a striped awning and a glowing popcorn kettle" width="1000" height="914" loading="lazy" style="max-width: 520px">
+      <figcaption>The Barker's concept, before it went to 3D.</figcaption>
+    </figure>
+
+    <p>Eleven was also too many for one pavilion. Seven made the cut: the Security Marshal on tracks, the Concession Barker, the Pyrotechnician, the Carousel Keeper, the High-Striker, the Claw Machine and the Jukebox. The Tour Guide, the Showman, the Shooting Gallery and the Fortune Automaton are retired. The fights themselves play the same, with the same hull, speed and warning times, so the Lagoon stays as hard as it was. It just looks a lot better doing it. Wrecked ones now topple and sink into the floor.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/lagoon-minibosses.webp" alt="The seven rebuilt minibosses in a row on Fountain Plaza at dusk, seen from the gameplay camera, their lamps glowing red and amber against the paving" width="1400" height="788" loading="lazy">
+      <figcaption>All seven on Fountain Plaza at dusk, from the game's camera.</figcaption>
+    </figure>
+
+    <h2>A smaller download</h2>
+    <p>Rebuilding things leaves old things behind. The last build was still carrying the old minibosses, a few test models and some unused music, and every small prop in every zone had full-size textures nobody could see at play zoom. Clearing that out took 0.2.4 from 7.7 GB installed to 6.5 GB, with no difference we could find in side-by-side renders.</p>
+
+    <h2>Inside the Menagerie Dome</h2>
+    <p>The night highway ended at the Menagerie Dome's gate. Now we're building what's behind it. The whole pavilion is one enormous glass dome, and its first zone is the Aviary Walk, a walk-through aviary under the glass. The crew come in through a netted tunnel as the sun comes up, just as the aviary's timer starts the dawn chorus. The speakers crackle, and every animatronic bird in the cages wakes at once. The fair still runs its show schedule every morning. Nobody has come to see it in generations.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/aviary-plan.webp" alt="Painted plan view of the Aviary Walk: a round floor under a glass dome, a netted corridor entering from the left, a cluster of flight cages in the middle and a winding rail line looping across the whole floor past feeding stops" width="1200" height="960" loading="lazy" style="max-width: 760px">
+      <figcaption>The plan. The zone is round, the game's first, and the rail winds across the whole floor.</figcaption>
+    </figure>
+
+    <p>This one is an escort, the campaign's first. The aviary's keeper cart wakes with the birds and starts its old feeding round, on a rail that winds right across the floor. It only rolls while your rig is near it, and it stops to feed at each station along the way. Get it to the last stop. If the robots wreck it, it reboots, so a bad moment costs time rather than the run. There's a bonus objective off the route, too. The aviary's sealed feed silo can be broken into for an extra part pick, but the cart waits for you while you do it.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/keeper-cart.webp" alt="The keeper cart in 3D: a sage and ivory rail cart shaped like a striped sled, carrying a big pale feed egg under a scalloped brass-studded canopy" width="960" height="720" loading="lazy" style="max-width: 640px">
+      <figcaption>The keeper cart, the thing you're protecting.</figcaption>
+    </figure>
+
+    <p>The birds are the new robots, and each one is built to go after the escort a different way. The Owl-moth is a diver: it ignores your rig and dives at the cart. The Pelican is a lane threat that spits down lanes behind a coral warning, so the cart's route has danger lanes you need to clear. The Wattle-crest is a heavy runner that leans on the cart at the feeding stops and shoves your rig off it. We're also trying something new with how they arrive. Instead of walking in from the edge, they drop out of the dome's heights onto the floor.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/aviary-birds.webp" alt="Three animatronic bird robots in gunmetal, sage and brass: the Owl-moth with wide target-painted wings, the long-legged Pelican with a glowing throat tank, and the heavy Wattle-crest with a double crest and shield wing-plates" width="1400" height="350" loading="lazy">
+      <figcaption>The Owl-moth, the Pelican and the Wattle-crest, fresh out of 3D.</figcaption>
+    </figure>
+
+    <p>At the last feeding stop the miniboss turns up: the Hatchery, a rolling glass incubator full of glowing eggs. It lobs egg bombs, hatches robot chicks to help it, and sweeps a heat-lamp cone in front of it. Its lamps go red as it takes damage.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/hatchery-concept.webp" alt="Concept art of the Hatchery: a gunmetal incubator on treads with a glass dome full of glowing speckled eggs, red heat lamps on brass arms, a scalloped coral and sage awning and an egg launcher on the back" width="1200" height="800" loading="lazy" style="max-width: 640px">
+      <figcaption>The Hatchery's concept art.</figcaption>
+    </figure>
+
+    <p>A lot of this zone is cages, netting and glass, and that turned out to be a real problem. The 3D models come out as solid shells with the bars and the glass painted on, so nothing behind them can be seen. A walk-through aviary you can't see through is no good. So the open parts are now rebuilt in the engine: the solid frames stay, and the bars, netting and glass become proper see-through materials.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/flight-cages.webp" alt="Close view of the flight cages at the centre of the aviary: ivory and brass arches, a walkway curving between tall barred cages, a roost tree with platforms inside" width="960" height="800" loading="lazy" style="max-width: 640px">
+      <figcaption>The flight cages, the landmark at the centre of the dome.</figcaption>
+    </figure>
+
+    <p>Two more things will make this zone look different from everything before it. The floor is mossy grey-green flagstone, the first cool floor in a game that has so far been almost all warm pale stone. And the planting is new: roost trees and display beds from other worlds, with only a few of the Lagoon's plants used to fill gaps.</p>
+
+    <figure class="shot">
+      <img src="/img/blog/four-builds-later/aviary-flora.webp" alt="Concept sheet of six alien plants for the Aviary Walk: three trees with flat swirled canopies and hanging seed pods, a pod mound, a fan of blade-like leaves and a low cluster of star rosettes" width="1200" height="675" loading="lazy" style="max-width: 760px">
+      <figcaption>The Aviary Walk's plants. They're meant to look like they came from somewhere else.</figcaption>
+    </figure>
+
+    <h2>What isn't good enough yet</h2>
+    <ul class="facts">
+      <li><strong>The Rigger's numbers are first values.</strong> Every modifier and affix needs more hours on it, and some will move.</li>
+      <li><strong>Old saves start with an empty Codex.</strong> Robots met before 0.2.4 weren't recorded, so they come back as you meet them again.</li>
+      <li><strong>The Hatchery's glass is still solid.</strong> Its eggs are hidden until it gets the same see-through treatment as the cages.</li>
+      <li><strong>The Aviary Walk isn't playable yet.</strong> Its layout, robots and models are done. Next it gets assembled and played.</li>
+    </ul>
+
+    <h2>What's next</h2>
+    <p>Assemble the Aviary Walk, get the birds swooping and the cart on its round, then on to the Habitat Rings outside the dome. The patch notes for each build, now with screenshots, have every number.</p>
+  </article>
+  <p class="back"><a href="/planettomorrow/blog/">&larr; Developer Blog</a></p>
+</main>
+</div>
+<footer><p>&copy; 2026 Strange Orbit Entertainment. All rights reserved. &middot; Contact: <a href="mailto:admin@astrangeorbit.com">admin@astrangeorbit.com</a></p><p class="legal">Planet Tomorrow&trade;, The Grand Exposition&trade; and Strange Orbit&trade; are trademarks of Strange Orbit Entertainment.</p></footer>
+</body>
+</html>
