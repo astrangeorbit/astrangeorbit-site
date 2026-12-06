@@ -213,6 +213,12 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 
 .featured h3 { font-family: var(--sign); font-size: 1.35rem; color: var(--brass); margin-bottom: 6px; }
 
+/* Screenshots under a featured change (generated page; images in /planettomorrow/patchnotes/img/) */
+.shot { margin: 16px 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 2px solid var(--brass); border-radius: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+.shot a:hover img { border-color: var(--coral); }
+.shot figcaption { margin-top: 6px; font-size: 0.9rem; color: var(--limestone); }
+
 .notes h4 {
   font-family: var(--sign);
   font-size: 1.1rem;
