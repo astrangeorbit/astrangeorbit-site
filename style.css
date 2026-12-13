@@ -73,6 +73,19 @@ main {
   margin: 0 auto 24px;
 }
 
+.tag {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 6px 20px;
+  font-family: var(--sign);
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+  border: 2px solid var(--brass);
+  border-radius: 999px;
+}
+
 .game-logo.hero { width: min(620px, 92%); margin-bottom: 8px; }
 
 p { max-width: 56ch; margin: 0 auto 16px; font-size: 1.1rem; }
