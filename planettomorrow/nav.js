@@ -101,10 +101,6 @@
       .then(function (html) { fill(group, src.pick(new DOMParser().parseFromString(html, "text/html"))); })
       .catch(function () { /* the static "All ..." link stays */ });
   });
-  if (current === "home") {
-    var head = nav.querySelector(".pt-nav-head");
-    if (head) head.setAttribute("aria-current", "page");
-  }
   markCurrent();
   window.addEventListener("hashchange", markCurrent);
 })();
