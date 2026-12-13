@@ -20,6 +20,20 @@
 
 html { background: var(--teal-deep); }
 
+/* Studio main page: game-neutral black. Game pages keep their own colours. */
+html.studio, html.studio body { background: #0b0b0d; }
+html.studio .rule { background: #3c3d42; height: 2px; }
+html.studio footer { border-top: 1px solid #2a2b30; color: #9a9aa2; }
+html.studio footer a { color: #d6d6dc; }
+html.studio .tag {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.22em;
+  color: #d6d6dc;
+  border: 1px solid #5a5b62;
+}
+
 body {
   font-family: var(--body);
   background: var(--teal-deep);
