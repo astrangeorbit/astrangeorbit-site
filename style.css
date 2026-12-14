@@ -415,3 +415,52 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .pt-nav-yt img, .yt-link img { width: 28px; height: 28px; flex: none; }
 .yt-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ivory); text-decoration: none; font-weight: 600; }
 .yt-link:hover { color: var(--coral); }
+
+/* Reclaim Varrow pages (<html class="varrow">): the game's own UI identity, "Foundry Issue".
+   Black ground; Josefin Sans titles in caps, widely tracked, bone; Barlow body; Barlow Condensed
+   captions; brass for ornament only (rules, diamonds), cyan for links. Fonts: SIL OFL 1.1,
+   licences in /fonts/varrow/. */
+@font-face { font-family: "Josefin Sans"; src: url("/fonts/varrow/josefin_sans.ttf") format("truetype"); font-weight: 100 700; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/fonts/varrow/barlow_medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("/fonts/varrow/barlow_condensed_semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+html.varrow {
+  --rv-title: "Josefin Sans", "Segoe UI", sans-serif;
+  --rv-body: "Barlow", "Segoe UI", sans-serif;
+  --rv-cond: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --rv-ink: #E0DBCC;
+  --rv-head: #F2EBD6;
+  --rv-dim: #8F949A;
+  --rv-brass: #B3996B;
+  --rv-cyan: #61DEFF;
+}
+html.varrow, html.varrow body { background: #0b0b0d; }
+html.varrow body { font-family: var(--rv-body); font-weight: 500; color: var(--rv-ink); }
+html.varrow .post-meta, html.varrow .back a {
+  font-family: var(--rv-cond); font-weight: 600; letter-spacing: 0.16em; color: var(--rv-dim);
+}
+html.varrow .post-title {
+  font-family: var(--rv-title); font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.2em; font-size: clamp(1.8rem, 5.5vw, 2.6rem); color: var(--rv-head);
+  margin: 8px 0 24px; padding-bottom: 18px; position: relative;
+  border-bottom: 1px solid var(--rv-brass);
+}
+html.varrow .post-title::after {
+  content: ""; position: absolute; left: 0; bottom: -5px; width: 9px; height: 9px;
+  background: var(--rv-brass); transform: rotate(45deg);
+}
+html.varrow h2 {
+  font-family: var(--rv-title); font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.18em; font-size: 1.15rem; color: var(--rv-head);
+  margin-top: 40px; padding-bottom: 8px; border-bottom: 1px solid rgba(179, 153, 107, 0.38);
+}
+html.varrow .post strong { color: var(--rv-head); font-weight: 600; }
+html.varrow ul.facts li { border-bottom-color: rgba(224, 219, 204, 0.12); }
+html.varrow ul.facts li::before {
+  width: 7px; height: 7px; border-radius: 0; background: var(--rv-brass);
+  transform: rotate(45deg); top: 1.25em;
+}
+html.varrow a { color: var(--rv-cyan); }
+html.varrow .back a:hover { color: var(--rv-cyan); }
+html.varrow footer { border-top: 1px solid #2a2b30; color: var(--rv-dim); font-family: var(--rv-cond); font-weight: 600; letter-spacing: 0.12em; }
+html.varrow footer a { color: var(--rv-ink); }
