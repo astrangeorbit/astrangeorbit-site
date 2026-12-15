@@ -134,7 +134,7 @@ def main():
             print(f"{key}: nothing new")
             continue
         webhook = os.environ.get(secret, "").strip()
-        if first_run or not seen:
+        if first_run:
             # First sight of this feed: mark the back catalogue as seen, post nothing.
             seen.extend(i for i, _ in new)
             changed = True
