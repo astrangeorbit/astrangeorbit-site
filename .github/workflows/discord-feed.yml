@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would be posted"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,8 +31,10 @@ jobs:
           DISCORD_WEBHOOK_PATCHNOTES: ${{ secrets.DISCORD_WEBHOOK_PATCHNOTES }}
           DISCORD_WEBHOOK_BLOG: ${{ secrets.DISCORD_WEBHOOK_BLOG }}
           DISCORD_WEBHOOK_VIDEOS: ${{ secrets.DISCORD_WEBHOOK_VIDEOS }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python .github/scripts/discord_feed.py
       - name: Save what was posted
+        if: always() && !inputs.dry_run
         run: |
           git add .github/discord-feed-state.json
           if git diff --cached --quiet; then exit 0; fi
