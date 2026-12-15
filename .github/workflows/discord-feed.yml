@@ -1,0 +1,37 @@
+name: Discord feed
+
+# Posts new patch notes, dev blog posts and YouTube videos to the Planet Tomorrow
+# Discord. See .github/scripts/discord_feed.py.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discord-feed
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post new items
+        env:
+          DISCORD_WEBHOOK_PATCHNOTES: ${{ secrets.DISCORD_WEBHOOK_PATCHNOTES }}
+          DISCORD_WEBHOOK_BLOG: ${{ secrets.DISCORD_WEBHOOK_BLOG }}
+          DISCORD_WEBHOOK_VIDEOS: ${{ secrets.DISCORD_WEBHOOK_VIDEOS }}
+        run: python .github/scripts/discord_feed.py
+      - name: Save what was posted
+        run: |
+          git add .github/discord-feed-state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "discord-feed"
+          git config user.email "discord-feed@users.noreply.github.com"
+          git commit -m "Discord feed: record posted items"
+          git push
