@@ -410,7 +410,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .shot figcaption a { color: var(--brass); }
 .shot figcaption { margin-top: 10px; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--limestone); }
 
-/* YouTube link in the side nav and on the game page: the official red play-button mark. */
+/* YouTube and Discord links in the side nav and on the game page, each with its official mark. */
 .pt-nav-yt { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .pt-nav-yt img, .yt-link img { width: 28px; height: 28px; flex: none; }
 .yt-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ivory); text-decoration: none; font-weight: 600; }
