@@ -11,6 +11,10 @@ on:
         description: "Only print what would be posted"
         type: boolean
         default: false
+      repost_all:
+        description: "Delete every earlier post and post everything again"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
           DISCORD_WEBHOOK_BLOG: ${{ secrets.DISCORD_WEBHOOK_BLOG }}
           DISCORD_WEBHOOK_VIDEOS: ${{ secrets.DISCORD_WEBHOOK_VIDEOS }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          REPOST_ALL: ${{ inputs.repost_all && '1' || '' }}
         run: python .github/scripts/discord_feed.py
       - name: Save what was posted
         if: always() && !inputs.dry_run
