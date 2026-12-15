@@ -46,4 +46,5 @@ jobs:
           git config user.name "discord-feed"
           git config user.email "discord-feed@users.noreply.github.com"
           git commit -m "Discord feed: record posted items"
+          git pull --rebase -q
           git push

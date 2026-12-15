@@ -1,221 +1,156 @@
 {
-  "patchnotes": [
-    "v0-1-0",
-    "v0-1-1",
-    "v0-1-2",
-    "v0-1-3",
-    "v0-1-4",
-    "v0-1-5",
-    "v0-1-6",
-    "v0-1-7",
-    "v0-2-0",
-    "v0-2-1",
-    "v0-2-5",
-    "v0-2-6",
-    "v0-2-7",
-    "v0-3-0",
-    "v0-3-5",
-    "v0-3-6",
-    "v0-3-7",
-    "v0-3-8",
-    "v0-3-9",
-    "v0-4-0"
-  ],
-  "blog": [
-    "/planettomorrow/blog/state-of-the-game-november-2026/",
-    "/planettomorrow/blog/the-highway-opens/",
-    "/planettomorrow/blog/stamp-number-two/",
-    "/planettomorrow/blog/stamps-three-and-four/"
-  ],
-  "videos": [
-    "QDYNHXSXPEM",
-    "2HBFnOnL2sQ",
-    "oOz1J6EVvoE",
-    "iVW7XQ7rhEs"
-  ],
   "messages": {
     "patchnotes": {
-      "v0-1-0": {
-        "ids": [
-          "1582194641485439081"
-        ],
-        "fp": "7bb4db376891"
-      },
-      "v0-1-1": {
-        "ids": [
-          "1582194647105675299"
-        ],
-        "fp": "6cf11f3b1481"
-      },
-      "v0-1-2": {
-        "ids": [
-          "1582194652000297088"
-        ],
-        "fp": "0068ccd9ee16"
-      },
-      "v0-1-3": {
-        "ids": [
-          "1582194657461272733"
-        ],
-        "fp": "019390a0ad07"
-      },
-      "v0-1-4": {
-        "ids": [
-          "1582194663572373570"
-        ],
-        "fp": "d48c987bf36d"
-      },
-      "v0-1-5": {
-        "ids": [
-          "1582194669457248473"
-        ],
-        "fp": "4d2db1d949b9"
-      },
-      "v0-1-6": {
-        "ids": [
-          "1582194675056513181"
-        ],
-        "fp": "1fb04be22e6a"
-      },
-      "v0-1-7": {
-        "ids": [
-          "1582194680341471328"
-        ],
-        "fp": "ef7d073f686f"
-      },
-      "v0-2-0": {
-        "ids": [
-          "1582194685508587625"
-        ],
-        "fp": "0d643a8d5bb5"
-      },
-      "v0-2-1": {
-        "ids": [
-          "1582194690739019921"
-        ],
-        "fp": "e9756c63cbd1"
-      },
-      "v0-2-5": {
-        "ids": [
-          "1582194695961051282",
-          "1582194701149151334",
-          "1582194707684003876"
-        ],
-        "fp": "07ae463b25b8"
-      },
-      "v0-2-6": {
-        "ids": [
-          "1582194713010770007"
-        ],
-        "fp": "a1ce55d98cd4"
-      },
-      "v0-2-7": {
-        "ids": [
-          "1582194719105097886"
-        ],
-        "fp": "8c586b1ddb4d"
-      },
-      "v0-3-0": {
-        "ids": [
-          "1582194725350539300"
-        ],
-        "fp": "0ec798a522b8"
-      },
-      "v0-3-5": {
-        "ids": [
-          "1582194730672857309",
-          "1582194735928311882"
-        ],
-        "fp": "4ea1a3b7461c"
-      },
-      "v0-3-6": {
-        "ids": [
-          "1582194741544747100"
-        ],
-        "fp": "369dfc9142a3"
-      },
-      "v0-3-7": {
-        "ids": [
-          "1582194748234666139"
-        ],
-        "fp": "1f41187dcdb2"
-      },
-      "v0-3-8": {
-        "ids": [
-          "1582194753397727305"
-        ],
-        "fp": "cd68c2d4ec76"
+      "v0-4-0": {
+        "ids": [],
+        "fp": "eee7d71ca73b"
       },
       "v0-3-9": {
-        "ids": [
-          "1582194758980206709"
-        ],
-        "fp": "e9f9fa2edb7e"
+        "ids": [],
+        "fp": "6d742bad8cb7"
       },
-      "v0-4-0": {
-        "ids": [
-          "1582245957356101638"
-        ],
-        "fp": "96e5fba1025d"
+      "v0-3-8": {
+        "ids": [],
+        "fp": "89f3622dd3a6"
+      },
+      "v0-3-7": {
+        "ids": [],
+        "fp": "2d6115a0951f"
+      },
+      "v0-3-6": {
+        "ids": [],
+        "fp": "754688d02b8d"
+      },
+      "v0-3-5": {
+        "ids": [],
+        "fp": "b66ae2455158"
+      },
+      "v0-3-0": {
+        "ids": [],
+        "fp": "198d3e605de6"
+      },
+      "v0-2-7": {
+        "ids": [],
+        "fp": "692bfcd3b004"
+      },
+      "v0-2-6": {
+        "ids": [],
+        "fp": "c6d132f9f267"
+      },
+      "v0-2-5": {
+        "ids": [],
+        "fp": "8dd543bd3a2d"
+      },
+      "v0-2-1": {
+        "ids": [],
+        "fp": "308c0506dbd8"
+      },
+      "v0-2-0": {
+        "ids": [],
+        "fp": "4a2b5a6417a6"
+      },
+      "v0-1-7": {
+        "ids": [],
+        "fp": "bec2ee3a6581"
+      },
+      "v0-1-6": {
+        "ids": [],
+        "fp": "c7f2f967e7e2"
+      },
+      "v0-1-5": {
+        "ids": [],
+        "fp": "78f22a43da17"
+      },
+      "v0-1-4": {
+        "ids": [],
+        "fp": "c403085cfa10"
+      },
+      "v0-1-3": {
+        "ids": [],
+        "fp": "35671c48e51b"
+      },
+      "v0-1-2": {
+        "ids": [],
+        "fp": "86f8bfe77685"
+      },
+      "v0-1-1": {
+        "ids": [],
+        "fp": "b11c68be451d"
+      },
+      "v0-1-0": {
+        "ids": [],
+        "fp": "ed1a40cabfb6"
       }
     },
     "blog": {
-      "/planettomorrow/blog/state-of-the-game-november-2026/": {
-        "ids": [
-          "1582194764353114278",
-          "1582194769537400885"
-        ],
-        "fp": "21a4f15efbfc"
-      },
-      "/planettomorrow/blog/the-highway-opens/": {
-        "ids": [
-          "1582194775732388032",
-          "1582194781071872085"
-        ],
-        "fp": "b68b1cdcd8bf"
+      "/planettomorrow/blog/stamps-three-and-four/": {
+        "ids": [],
+        "fp": "daba24c46e33"
       },
       "/planettomorrow/blog/stamp-number-two/": {
-        "ids": [
-          "1582194786796970015",
-          "1582194792186773504",
-          "1582194798004015327",
-          "1582194803603546267"
-        ],
-        "fp": "7c081575e361"
+        "ids": [],
+        "fp": "49a0f6cc1855"
       },
-      "/planettomorrow/blog/stamps-three-and-four/": {
-        "ids": [
-          "1582245962884055101",
-          "1582245968047505500"
-        ],
-        "fp": "17fc0da73de4"
+      "/planettomorrow/blog/the-highway-opens/": {
+        "ids": [],
+        "fp": "eadc7cd6203e"
+      },
+      "/planettomorrow/blog/state-of-the-game-november-2026/": {
+        "ids": [],
+        "fp": "bbfaae9be341"
       }
     },
     "videos": {
-      "QDYNHXSXPEM": {
-        "ids": [
-          "1582194810318495754"
-        ],
-        "fp": "9fbbd5e91b59"
-      },
-      "2HBFnOnL2sQ": {
-        "ids": [
-          "1582194815385477243"
-        ],
-        "fp": "250c08e6e1bf"
+      "iVW7XQ7rhEs": {
+        "ids": [],
+        "fp": "b68ec381c4ed"
       },
       "oOz1J6EVvoE": {
-        "ids": [
-          "1582194820393209930"
-        ],
-        "fp": "a0efbc7c8f52"
+        "ids": [],
+        "fp": "1e6647d45b16"
       },
-      "iVW7XQ7rhEs": {
-        "ids": [
-          "1582194825468448990"
-        ],
-        "fp": "938a60b705c3"
+      "2HBFnOnL2sQ": {
+        "ids": [],
+        "fp": "7c453dd2b789"
+      },
+      "QDYNHXSXPEM": {
+        "ids": [],
+        "fp": "411ddb8304b2"
       }
     }
-  }
+  },
+  "patchnotes": [
+    "v0-4-0",
+    "v0-3-9",
+    "v0-3-8",
+    "v0-3-7",
+    "v0-3-6",
+    "v0-3-5",
+    "v0-3-0",
+    "v0-2-7",
+    "v0-2-6",
+    "v0-2-5",
+    "v0-2-1",
+    "v0-2-0",
+    "v0-1-7",
+    "v0-1-6",
+    "v0-1-5",
+    "v0-1-4",
+    "v0-1-3",
+    "v0-1-2",
+    "v0-1-1",
+    "v0-1-0"
+  ],
+  "blog": [
+    "/planettomorrow/blog/stamps-three-and-four/",
+    "/planettomorrow/blog/stamp-number-two/",
+    "/planettomorrow/blog/the-highway-opens/",
+    "/planettomorrow/blog/state-of-the-game-november-2026/"
+  ],
+  "videos": [
+    "iVW7XQ7rhEs",
+    "oOz1J6EVvoE",
+    "2HBFnOnL2sQ",
+    "QDYNHXSXPEM"
+  ]
 }
