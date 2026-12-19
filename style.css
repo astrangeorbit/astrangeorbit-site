@@ -14,6 +14,7 @@
   --brass: #C79A4B;
   --coral: #E86F58;
   --limestone: #D8CCB8;
+  --col: 800px; /* text column: wide enough that headings and the tagline stay on one line at desktop sizes */
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -47,7 +48,7 @@ body {
 main {
   flex: 1;
   width: 100%;
-  max-width: 880px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 48px 24px 64px;
   text-align: center;
@@ -124,14 +125,15 @@ p { max-width: 56ch; margin: 0 auto 16px; font-size: 1.1rem; }
 /* Planet Tomorrow page */
 .tagline {
   font-family: var(--sign);
-  font-size: 1.6rem;
+  font-size: 1.15rem;
   color: var(--brass);
   margin: 8px auto 20px;
+  max-width: none;
 }
 
 ul.facts strong { color: var(--brass); }
 
-.story { text-align: left; max-width: 62ch; margin: 0 auto; }
+.story { text-align: left; max-width: var(--col); margin: 0 auto; }
 
 h1.sr-only {
   position: absolute;
@@ -146,13 +148,13 @@ h2 {
   font-size: 1.6rem;
   color: var(--brass);
   margin: 44px auto 12px;
-  max-width: 62ch;
+  max-width: var(--col);
   text-align: left;
 }
 
 .story p { margin-left: 0; margin-right: 0; max-width: none; }
 
-ul.facts { list-style: none; max-width: 62ch; margin: 0 auto; text-align: left; }
+ul.facts { list-style: none; max-width: var(--col); margin: 0 auto; text-align: left; }
 
 ul.facts li {
   padding: 10px 0 10px 22px;
@@ -219,7 +221,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 
 .notes {
   text-align: left;
-  max-width: 62ch;
+  max-width: var(--col);
   margin: 56px auto 0;
   padding-top: 40px;
   border-top: 1px solid rgba(244, 239, 226, 0.2);
@@ -261,9 +263,9 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 .pt-shell {
   flex: 1;
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
+  grid-template-columns: clamp(300px, 27vw, 380px) minmax(0, 1fr);
   width: 100%;
-  max-width: 1240px;
+  max-width: 1500px;
   margin: 0 auto;
 }
 
@@ -325,7 +327,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
   border-radius: 6px;
   color: var(--limestone);
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   line-height: 1.35;
 }
 
@@ -355,7 +357,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 }
 
 /* Developer blog */
-.post-list { list-style: none; max-width: 62ch; margin: 0 auto; text-align: left; }
+.post-list { list-style: none; max-width: var(--col); margin: 0 auto; text-align: left; }
 
 .post-list a {
   display: block;
@@ -373,7 +375,7 @@ footer a:hover, footer a:focus-visible { color: var(--ivory); text-decoration: u
 
 .post-summary { display: block; font-size: 1.05rem; }
 
-.post { text-align: left; max-width: 62ch; margin: 8px auto 0; }
+.post { text-align: left; max-width: var(--col); margin: 8px auto 0; }
 
 .post p, .post ul.facts { margin-left: 0; margin-right: 0; max-width: none; }
 
